@@ -8,8 +8,8 @@
 #include <chrono>
 using namespace std;
 
-
 //HOMEWORK-LERE BAXMAQ UCUN REGIONU ACIN VE KOMMENTDEN CIXARDIN
+
 
 
 #pragma region HW 1
